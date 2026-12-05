@@ -14,9 +14,11 @@ import { SITE_URL, appLoginUrl } from "@/lib/site";
  * playing before it has fully downloaded. Copy follows the public-site rules:
  * no dashes, no Citrus.
  */
-const VIDEO = "/promo/trainera-pitch-tia.mp4";
-const POSTER = "/promo/trainera-pitch-tia-poster.jpg";
-const CAPTIONS = "/promo/trainera-pitch-tia.vtt";
+// v2 (5 Dec 2026): Tia's new look. A new file name so browsers and link
+// previews never keep the old copy.
+const VIDEO = "/promo/trainera-pitch-tia-v2.mp4";
+const POSTER = "/promo/trainera-pitch-tia-v2-poster.jpg";
+const CAPTIONS = "/promo/trainera-pitch-tia-v2.vtt";
 /** Link previews name the marketing host (trainera.ai), where this page is shared from. */
 const SHARE_ORIGIN = SITE_URL;
 

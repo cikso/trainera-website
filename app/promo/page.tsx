@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 import { BrandMark } from "@/components/brand-mark";
-import { PROMO_CAPTIONS, PROMO_POSTER, PROMO_VIDEO } from "@/lib/promo-video";
 import { SITE_URL, appLoginUrl } from "@/lib/site";
 
 /**
@@ -10,15 +9,16 @@ import { SITE_URL, appLoginUrl } from "@/lib/site";
  * presents, for sales agents to send to prospects. Link-shared, so it is kept
  * out of search results (robots below).
  *
- * The video, its poster and captions are static files under public/promo/
- * (paths in lib/promo-video.ts, shared with the home page).
+ * The video, its poster and captions are static files under public/promo/.
  * The video is the web-encoded 1080p cut (H.264, faststart) so it starts
  * playing before it has fully downloaded. Copy follows the public-site rules:
  * no dashes, no Citrus.
  */
-const VIDEO = PROMO_VIDEO;
-const POSTER = PROMO_POSTER;
-const CAPTIONS = PROMO_CAPTIONS;
+// v2 (5 Dec 2026): Tia's new look. A new file name so browsers and link
+// previews never keep the old copy.
+const VIDEO = "/promo/trainera-pitch-tia-v2.mp4";
+const POSTER = "/promo/trainera-pitch-tia-v2-poster.jpg";
+const CAPTIONS = "/promo/trainera-pitch-tia-v2.vtt";
 /** Link previews name the marketing host (trainera.ai), where this page is shared from. */
 const SHARE_ORIGIN = SITE_URL;
 

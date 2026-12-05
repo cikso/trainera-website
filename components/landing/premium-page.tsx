@@ -31,7 +31,6 @@ import "@fontsource-variable/bricolage-grotesque/opsz.css";
 import "@fontsource-variable/inter/wght-italic.css";
 import "./premium.css";
 import { LandingNav, BrandLine } from "./landing-nav";
-import { PROMO_CAPTIONS, PROMO_POSTER, PROMO_VIDEO } from "@/lib/promo-video";
 
 /* Portrait sprite (public/landing/premium/customer-portraits.webp, 3 x 2). */
 const FACES = [
@@ -280,32 +279,6 @@ export function PremiumLandingPage({
             <p className="tp-tagline">
               <span>Practise with AI.</span> <span className="tp-tagline-accent">Perform with confidence.</span>
             </p>
-          </div>
-        </section>
-
-        {/* ============ VIDEO ============
-            The 60 second pitch video from trainera.ai/promo (same files, lib/promo-video.ts).
-            preload="none": nothing downloads until the visitor presses play. */}
-        <section className="tp-band tp-band-night" id="s-video" aria-labelledby="tp-video-title">
-          <div className="tp-wrap">
-            <div className="tp-section-head tp-video-head">
-              <Eyebrow>Trainera in 60 seconds</Eyebrow>
-              <h2 className="tp-h2" id="tp-video-title">
-                Meet Tia, your AI trainer.
-              </h2>
-              <p className="tp-lead">
-                In one minute she shows you how Trainera gets the people who talk to your customers ready for every
-                conversation.
-              </p>
-            </div>
-            <div className="tp-video">
-              <video controls playsInline preload="none" poster={PROMO_POSTER}>
-                <source src={PROMO_VIDEO} type="video/mp4" />
-                <track kind="captions" src={PROMO_CAPTIONS} srcLang="en" label="English" />
-                Your browser can&apos;t play this video.{" "}
-                <a href={PROMO_VIDEO}>Download it instead</a>.
-              </video>
-            </div>
           </div>
         </section>
 

@@ -34,7 +34,7 @@ npm run build
 | Header and menu | | `components/landing/landing-nav.tsx` |
 | Book a demo | `/book-a-demo` | `app/book-a-demo/page.tsx`, form in `app/book-a-demo/demo-form.tsx` |
 | Privacy policy | `/privacy` | `app/privacy/page.tsx` (needs the owner's approval, see below) |
-| Promo video | `/promo` | `app/promo/page.tsx` |
+| Promo video | `/promo` | `app/promo/page.tsx` (the same video sits under the home page hero; its file paths are in `lib/promo-video.ts`) |
 | CSIA program video | `/CCCE` | `app/ccce/page.tsx` |
 | CSIA welcome tour | `/CSIAvideo` | `app/csiavideo/page.tsx` |
 | Pictures and videos | | `public/` |

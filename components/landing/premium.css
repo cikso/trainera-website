@@ -192,6 +192,18 @@
 /* ---------- bands ---------- */
 .tp-band { padding-block: clamp(56px, 6.5vw, 92px); }
 .tp-band-grey { background: var(--tp-band); }
+/* Dark band for the 60 second video under the hero (the video's own stage is dark). */
+.tp-band-night { background: var(--tp-night); color: var(--tp-night-text); }
+.tp-band-night .tp-h2 { color: var(--tp-on-dark); }
+.tp-band-night .tp-eyebrow { color: var(--tp-orange); }
+.tp-band-night .tp-lead { color: var(--tp-night-text); }
+.tp-video-head { align-items: center; margin-inline: auto; text-align: center; }
+.tp-video {
+  max-width: 1040px; margin: clamp(28px, 4vw, 44px) auto 0; overflow: hidden;
+  border: 1px solid var(--tp-night-line); border-radius: var(--tp-r-img); background: #12100e;
+}
+.tp-video video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; }
+.tp-video a { color: var(--tp-on-dark); }
 .tp-section-head { display: flex; flex-direction: column; gap: 14px; max-width: 760px; }
 .tp-section-head .tp-lead { font-size: 18px; }
 

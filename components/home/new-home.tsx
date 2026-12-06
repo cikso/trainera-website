@@ -408,7 +408,7 @@ export function NewHomePage({ loginUrl }: { loginUrl: string }) {
           <span className="d" style={{ fontSize: "19px", fontWeight: "500" }}>Recruitment</span>
         </div>
       </header>
-      <section style={{ padding: "clamp(52px, 5.2vw, 76px) 24px clamp(52px, 5.2vw, 76px)", background: "linear-gradient(180deg, rgba(250,248,244,0) 70%, #FAF8F4 100%), radial-gradient(46% 58% at 8% 22%, rgba(247,132,30,0.15), rgba(247,132,30,0) 70%), radial-gradient(40% 52% at 94% 34%, rgba(255,205,222,0.50), rgba(255,205,222,0) 70%), radial-gradient(50% 60% at 60% 104%, rgba(253,231,186,0.60), rgba(253,231,186,0) 70%), #FFFDFB" }}>
+      <section style={{ padding: "clamp(52px, 5.2vw, 76px) 24px clamp(52px, 5.2vw, 76px)", background: "radial-gradient(46% 58% at 8% 22%, rgba(247,132,30,0.15), rgba(247,132,30,0) 70%), radial-gradient(40% 52% at 94% 34%, rgba(255,205,222,0.50), rgba(255,205,222,0) 70%), radial-gradient(50% 60% at 60% 104%, rgba(253,231,186,0.60), rgba(253,231,186,0) 70%), #FFFDFB" }}>
         <div style={{ maxWidth: "1120px", margin: "0 auto", display: "flex", flexDirection: "column", alignItems: "center", gap: "28px", textAlign: "center" }}>
           <div id="video" style={{ width: "100%", maxWidth: "900px", display: "flex", flexDirection: "column", alignItems: "center", gap: "20px" }}>
             <h2 className="d" style={{ margin: "0 0 4px", fontSize: "clamp(30px, 3.2vw, 44px)", lineHeight: "1.1", letterSpacing: "-0.025em", fontWeight: "500" }}>Trainera in 60 seconds</h2>
@@ -450,6 +450,74 @@ export function NewHomePage({ loginUrl }: { loginUrl: string }) {
                 <span style={{ fontSize: "0.34em", letterSpacing: "0", fontWeight: "400" }}>questions</span>
               </div>
               <p style={{ margin: "0", maxWidth: "220px", fontSize: "14px", lineHeight: "1.45", color: "#5E5A52" }}>on a spaced schedule after each course, so learning stays fresh</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="csia" style={{ padding: "clamp(28px, 2.8vw, 40px) 24px clamp(52px, 5.2vw, 76px)", background: "radial-gradient(50% 30% at 60% 0%, rgba(253,231,186,0.55), rgba(253,231,186,0) 70%), linear-gradient(180deg, #FFFDFB 0%, #FDE9D6 62%, #FAF8F4 100%)" }}>
+        <div style={{ maxWidth: "1200px", margin: "0 auto", background: "#211F1C", color: "#FFFFFF", borderRadius: "28px", padding: "clamp(22px, 3.2vw, 44px)", boxShadow: "0 30px 70px rgba(33,31,28,0.22)", display: "flex", flexWrap: "wrap", gap: "28px 48px", alignItems: "center" }}>
+          <div style={{ flex: "1 1 340px", display: "flex", flexDirection: "column", alignItems: "flex-start", gap: "16px" }}>
+            <div style={{ display: "flex", alignItems: "center", gap: "14px", flexWrap: "wrap" }}>
+              <span style={{ display: "inline-flex", background: "#FFFFFF", borderRadius: "12px", padding: "8px 12px" }}>
+                <Image src="/csia/csia-logo.png" width={753} height={401} alt="CSIA" style={{ display: "block", height: "30px", width: "auto" }} sizes="120px" />
+              </span>
+              <p style={{ margin: "0", fontSize: "13px", fontWeight: "600", letterSpacing: "0.08em", textTransform: "uppercase", color: "#F7841E" }}>Chosen by CSIA to deliver CCCE</p>
+            </div>
+            <h2 className="d" style={{ margin: "0", fontSize: "clamp(28px, 3vw, 42px)", lineHeight: "1.12", letterSpacing: "-0.025em", fontWeight: "400", textWrap: "balance" }}>Built with professional trainers</h2>
+            <p style={{ margin: "0", fontSize: "16px", lineHeight: "1.6", color: "rgba(255,255,255,0.82)" }}>Since 1997, the Customer Service Institute of Australia (CSIA) has helped Australian organisations raise the bar for customer experience through specialist training and certification aligned with an internationally recognised standard. CSIA’s certified trainers chose Trainera to deliver their Certified Contact Centre Excellence (CCCE) program, and helped shape how it works. The program has six modules with Sia, your AI coach, sample calls to learn from and realistic practice conversations. Learners who complete it earn the Certified Contact Centre Professional (CCCP) qualification.</p>
+            <p style={{ margin: "0", fontSize: "14px", lineHeight: "1.55", color: "rgba(255,255,255,0.72)" }}>Presented on stage at the CSIA Australian Service Excellence Awards gala dinner on 6 November 2026, to an audience of hundreds.</p>
+            <div style={{ display: "flex", flexWrap: "wrap", gap: "12px", marginTop: "4px" }}>
+              <Link className="pill" href="/CCCE" style={{ background: "#F7841E", color: "#211F1C", textDecoration: "none", fontWeight: "600", fontSize: "15px", padding: "12px 22px", borderRadius: "999px", display: "inline-flex", alignItems: "center", gap: "10px" }}>
+                {"See the CCCE program "}
+                <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                  <path d="M5 12h14" />
+                  <path d="m12 5 7 7-7 7" />
+                </svg>
+              </Link>
+              <Link className="pill" href="/book-a-demo" style={{ background: "transparent", border: "1px solid rgba(255,255,255,0.45)", color: "#FFFFFF", textDecoration: "none", fontWeight: "600", fontSize: "15px", padding: "11px 22px", borderRadius: "999px" }}>Book a demo</Link>
+            </div>
+          </div>
+          <div style={{ flex: "1.4 1 460px", minWidth: "0", display: "flex", flexDirection: "column", gap: "12px" }}>
+            <div style={{ position: "relative", aspectRatio: "16 / 9", borderRadius: "16px", overflow: "hidden", background: "#12100E" }}>
+              {v.ccceOff && (
+                <>
+                  <button onClick={v.playCcce} aria-label="Play the CCCE program video, 1 minute 36 seconds" style={{ position: "absolute", inset: "0", width: "100%", height: "100%", border: "0", padding: "0", margin: "0", background: "#12100E", cursor: "pointer", display: "block", color: "#FFFFFF", font: "inherit", textAlign: "left" }}>
+                    <Image src="/csia/ccce-promo-poster.jpg" width={1280} height={720} alt="" style={{ position: "absolute", inset: "0", width: "100%", height: "100%", objectFit: "cover" }} sizes="(max-width: 980px) 100vw, 640px" />
+                    {" "}
+                    <span style={{ position: "absolute", inset: "0", background: "linear-gradient(180deg, rgba(18,16,14,0) 52%, rgba(18,16,14,0.78) 100%)" }}></span>
+                    {" "}
+                    <span style={{ position: "absolute", left: "18px", right: "18px", bottom: "16px", display: "flex", alignItems: "center", gap: "14px" }}>
+                      <span className="cplay" style={{ flex: "none", width: "58px", height: "58px", borderRadius: "999px", background: "#F7841E", color: "#211F1C", display: "inline-flex", alignItems: "center", justifyContent: "center", boxShadow: "0 10px 26px rgba(0,0,0,0.35)" }}>
+                        <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" stroke="none">
+                          <polygon points="6 3 20 12 6 21 6 3" />
+                        </svg>
+                      </span>
+                      <span className="cplab" style={{ display: "flex", flexDirection: "column", gap: "2px" }}>
+                        <span style={{ fontSize: "17px", fontWeight: "600", lineHeight: "1.25" }}>Watch the CCCE program video</span>
+                        <span style={{ fontSize: "14px", color: "rgba(255,255,255,0.78)" }}>1 min 36 sec, with captions</span>
+                      </span>
+                    </span>
+                  </button>
+                </>
+              )}
+              {v.ccceOn && (
+                <>
+                  <video controls playsInline preload="auto" poster="/csia/ccce-promo-poster.jpg" aria-label="The CSIA Certified Contact Centre Excellence program video" style={{ position: "absolute", inset: "0", width: "100%", height: "100%", background: "#12100E" }}>
+                    <source src="/csia/ccce-promo.mp4" type="video/mp4" />
+                  </video>
+                </>
+              )}
+            </div>
+            <div style={{ display: "flex", flexWrap: "wrap", gap: "12px" }}>
+              <div className="ct" style={{ position: "relative", flex: "1 1 140px", minHeight: "124px", borderRadius: "16px", overflow: "hidden", background: "#12100E" }}>
+                <Image src="/home/csia-gala-screen.webp" width={1600} height={1077} alt="The gala dinner with the Certified Contact Centre Excellence program on the stage screens" style={{ position: "absolute", inset: "0", width: "100%", height: "100%", objectFit: "cover", objectPosition: "62% 42%" }} sizes="(max-width: 600px) 30vw, 200px" />
+              </div>
+              <div className="ct" style={{ position: "relative", flex: "1 1 140px", minHeight: "124px", borderRadius: "16px", overflow: "hidden", background: "#12100E" }}>
+                <Image src="/home/csia-stage.webp" width={1200} height={800} alt="A CSIA presenter at the lectern with the Certified Contact Centre welcome screen behind her" style={{ position: "absolute", inset: "0", width: "100%", height: "100%", objectFit: "cover", objectPosition: "40% 50%" }} sizes="(max-width: 600px) 30vw, 200px" />
+              </div>
+              <div className="ct" style={{ position: "relative", flex: "1 1 140px", minHeight: "124px", borderRadius: "16px", overflow: "hidden", background: "#12100E" }}>
+                <Image src="/home/csia-gala-main.webp" width={1200} height={800} alt="The CSIA Australian Service Excellence Awards gala dinner: hundreds of guests at their tables in front of the stage screens" style={{ position: "absolute", inset: "0", width: "100%", height: "100%", objectFit: "cover", objectPosition: "62% 45%" }} sizes="(max-width: 600px) 30vw, 200px" />
+              </div>
             </div>
           </div>
         </div>
@@ -979,74 +1047,6 @@ export function NewHomePage({ loginUrl }: { loginUrl: string }) {
               </div>
               <h3 className="d" style={{ margin: "6px 0 0", fontSize: "22px", lineHeight: "1.2", letterSpacing: "-0.02em", fontWeight: "500" }}>Your standards</h3>
               <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.6", color: "#5E5A52" }}>Your scorecards, products, processes and wording. Trainera grades against what good looks like in your business.</p>
-            </div>
-          </div>
-        </div>
-      </section>
-      <section id="csia" style={{ padding: "clamp(28px, 2.8vw, 40px) 24px clamp(52px, 5.2vw, 76px)", background: "radial-gradient(50% 30% at 60% 0%, rgba(253,231,186,0.55), rgba(253,231,186,0) 70%), linear-gradient(180deg, #FFFDFB 0%, #FDE9D6 62%, #FAF8F4 100%)" }}>
-        <div style={{ maxWidth: "1200px", margin: "0 auto", background: "#211F1C", color: "#FFFFFF", borderRadius: "28px", padding: "clamp(22px, 3.2vw, 44px)", boxShadow: "0 30px 70px rgba(33,31,28,0.22)", display: "flex", flexWrap: "wrap", gap: "28px 48px", alignItems: "center" }}>
-          <div style={{ flex: "1 1 340px", display: "flex", flexDirection: "column", alignItems: "flex-start", gap: "16px" }}>
-            <div style={{ display: "flex", alignItems: "center", gap: "14px", flexWrap: "wrap" }}>
-              <span style={{ display: "inline-flex", background: "#FFFFFF", borderRadius: "12px", padding: "8px 12px" }}>
-                <Image src="/csia/csia-logo.png" width={753} height={401} alt="CSIA" style={{ display: "block", height: "30px", width: "auto" }} sizes="120px" />
-              </span>
-              <p style={{ margin: "0", fontSize: "13px", fontWeight: "600", letterSpacing: "0.08em", textTransform: "uppercase", color: "#F7841E" }}>Chosen by CSIA to deliver CCCE</p>
-            </div>
-            <h2 className="d" style={{ margin: "0", fontSize: "clamp(28px, 3vw, 42px)", lineHeight: "1.12", letterSpacing: "-0.025em", fontWeight: "400", textWrap: "balance" }}>Built with professional trainers</h2>
-            <p style={{ margin: "0", fontSize: "16px", lineHeight: "1.6", color: "rgba(255,255,255,0.82)" }}>Since 1997, the Customer Service Institute of Australia (CSIA) has helped Australian organisations raise the bar for customer experience through specialist training and certification aligned with an internationally recognised standard. CSIA’s certified trainers chose Trainera to deliver their Certified Contact Centre Excellence (CCCE) program, and helped shape how it works. The program has six modules with Sia, your AI coach, sample calls to learn from and realistic practice conversations. Learners who complete it earn the Certified Contact Centre Professional (CCCP) qualification.</p>
-            <p style={{ margin: "0", fontSize: "14px", lineHeight: "1.55", color: "rgba(255,255,255,0.72)" }}>Presented on stage at the CSIA Australian Service Excellence Awards gala dinner on 6 November 2026, to an audience of hundreds.</p>
-            <div style={{ display: "flex", flexWrap: "wrap", gap: "12px", marginTop: "4px" }}>
-              <Link className="pill" href="/CCCE" style={{ background: "#F7841E", color: "#211F1C", textDecoration: "none", fontWeight: "600", fontSize: "15px", padding: "12px 22px", borderRadius: "999px", display: "inline-flex", alignItems: "center", gap: "10px" }}>
-                {"See the CCCE program "}
-                <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                  <path d="M5 12h14" />
-                  <path d="m12 5 7 7-7 7" />
-                </svg>
-              </Link>
-              <Link className="pill" href="/book-a-demo" style={{ background: "transparent", border: "1px solid rgba(255,255,255,0.45)", color: "#FFFFFF", textDecoration: "none", fontWeight: "600", fontSize: "15px", padding: "11px 22px", borderRadius: "999px" }}>Book a demo</Link>
-            </div>
-          </div>
-          <div style={{ flex: "1.4 1 460px", minWidth: "0", display: "flex", flexDirection: "column", gap: "12px" }}>
-            <div style={{ position: "relative", aspectRatio: "16 / 9", borderRadius: "16px", overflow: "hidden", background: "#12100E" }}>
-              {v.ccceOff && (
-                <>
-                  <button onClick={v.playCcce} aria-label="Play the CCCE program video, 1 minute 36 seconds" style={{ position: "absolute", inset: "0", width: "100%", height: "100%", border: "0", padding: "0", margin: "0", background: "#12100E", cursor: "pointer", display: "block", color: "#FFFFFF", font: "inherit", textAlign: "left" }}>
-                    <Image src="/csia/ccce-promo-poster.jpg" width={1280} height={720} alt="" style={{ position: "absolute", inset: "0", width: "100%", height: "100%", objectFit: "cover" }} sizes="(max-width: 980px) 100vw, 640px" />
-                    {" "}
-                    <span style={{ position: "absolute", inset: "0", background: "linear-gradient(180deg, rgba(18,16,14,0) 52%, rgba(18,16,14,0.78) 100%)" }}></span>
-                    {" "}
-                    <span style={{ position: "absolute", left: "18px", right: "18px", bottom: "16px", display: "flex", alignItems: "center", gap: "14px" }}>
-                      <span className="cplay" style={{ flex: "none", width: "58px", height: "58px", borderRadius: "999px", background: "#F7841E", color: "#211F1C", display: "inline-flex", alignItems: "center", justifyContent: "center", boxShadow: "0 10px 26px rgba(0,0,0,0.35)" }}>
-                        <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" stroke="none">
-                          <polygon points="6 3 20 12 6 21 6 3" />
-                        </svg>
-                      </span>
-                      <span className="cplab" style={{ display: "flex", flexDirection: "column", gap: "2px" }}>
-                        <span style={{ fontSize: "17px", fontWeight: "600", lineHeight: "1.25" }}>Watch the CCCE program video</span>
-                        <span style={{ fontSize: "14px", color: "rgba(255,255,255,0.78)" }}>1 min 36 sec, with captions</span>
-                      </span>
-                    </span>
-                  </button>
-                </>
-              )}
-              {v.ccceOn && (
-                <>
-                  <video controls playsInline preload="auto" poster="/csia/ccce-promo-poster.jpg" aria-label="The CSIA Certified Contact Centre Excellence program video" style={{ position: "absolute", inset: "0", width: "100%", height: "100%", background: "#12100E" }}>
-                    <source src="/csia/ccce-promo.mp4" type="video/mp4" />
-                  </video>
-                </>
-              )}
-            </div>
-            <div style={{ display: "flex", flexWrap: "wrap", gap: "12px" }}>
-              <div className="ct" style={{ position: "relative", flex: "1 1 140px", minHeight: "124px", borderRadius: "16px", overflow: "hidden", background: "#12100E" }}>
-                <Image src="/home/csia-gala-screen.webp" width={1600} height={1077} alt="The gala dinner with the Certified Contact Centre Excellence program on the stage screens" style={{ position: "absolute", inset: "0", width: "100%", height: "100%", objectFit: "cover", objectPosition: "62% 42%" }} sizes="(max-width: 600px) 30vw, 200px" />
-              </div>
-              <div className="ct" style={{ position: "relative", flex: "1 1 140px", minHeight: "124px", borderRadius: "16px", overflow: "hidden", background: "#12100E" }}>
-                <Image src="/home/csia-stage.webp" width={1200} height={800} alt="A CSIA presenter at the lectern with the Certified Contact Centre welcome screen behind her" style={{ position: "absolute", inset: "0", width: "100%", height: "100%", objectFit: "cover", objectPosition: "40% 50%" }} sizes="(max-width: 600px) 30vw, 200px" />
-              </div>
-              <div className="ct" style={{ position: "relative", flex: "1 1 140px", minHeight: "124px", borderRadius: "16px", overflow: "hidden", background: "#12100E" }}>
-                <Image src="/home/csia-gala-main.webp" width={1200} height={800} alt="The CSIA Australian Service Excellence Awards gala dinner: hundreds of guests at their tables in front of the stage screens" style={{ position: "absolute", inset: "0", width: "100%", height: "100%", objectFit: "cover", objectPosition: "62% 45%" }} sizes="(max-width: 600px) 30vw, 200px" />
-              </div>
             </div>
           </div>
         </div>

@@ -30,7 +30,7 @@ npm run build
 
 | Page | Address | File |
 |---|---|---|
-| Home page | `/` | `components/landing/premium-page.tsx` (styles in `components/landing/premium.css`) |
+| Home page | `/` | `components/home/new-home.tsx` (styles in `components/home/new-home.css`, words, timings and scores in `components/home/home-data.ts`, film, call recording and pictures in `public/home/`) |
 | Header and menu | | `components/landing/landing-nav.tsx` |
 | Book a demo | `/book-a-demo` | `app/book-a-demo/page.tsx`, form in `app/book-a-demo/demo-form.tsx` |
 | Privacy policy | `/privacy` | `app/privacy/page.tsx` (needs the owner's approval, see below) |

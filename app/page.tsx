@@ -1,12 +1,12 @@
 import type { Metadata } from "next";
 
-import { PremiumLandingPage } from "@/components/landing/premium-page";
+import { NewHomePage } from "@/components/home/new-home";
 import { SHARE_IMAGE, SITE_URL, appLoginUrl, organizationJsonLd } from "@/lib/site";
 
 /**
  * The home page (trainera.ai). The whole page lives in
- * components/landing/premium-page.tsx; its styles are in
- * components/landing/premium.css.
+ * components/home/new-home.tsx; its styles are in components/home/new-home.css
+ * and its words, timings and scores in components/home/home-data.ts.
  *
  * "Log in" goes to the app (app.trainera.ai/login), a different website, so
  * it is passed in as a full address. "Book a demo" stays on this site.
@@ -45,7 +45,7 @@ export default function HomePage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationJsonLd(DESCRIPTION)) }}
       />
-      <PremiumLandingPage loginUrl={appLoginUrl()} />
+      <NewHomePage loginUrl={appLoginUrl()} />
     </>
   );
 }

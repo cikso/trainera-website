@@ -1,0 +1,112 @@
+/* The new home page (components/home/new-home.tsx). Every rule is scoped
+   under .hv2 so it never reaches another page.
+
+   The site's Tailwind base styles reset headings, paragraphs, links and
+   pictures. The design was drawn on the browser's own defaults, so the block
+   below puts those back for this page only (inline styles still win). */
+.hv2 :where(h1){font-size:2em;font-weight:700;margin:.67em 0}
+.hv2 :where(h2){font-size:1.5em;font-weight:700;margin:.83em 0}
+.hv2 :where(h3){font-size:1.17em;font-weight:700;margin:1em 0}
+.hv2 :where(p){margin:1em 0}
+.hv2 :where(b,strong){font-weight:700}
+.hv2 :where(a){text-decoration:underline}
+.hv2 :where(img,svg,video,audio){display:inline;vertical-align:baseline}
+.hv2 :where(img,video){max-width:none}
+.hv2 :where(button){padding:1px 6px}
+
+.hv2 *{box-sizing:border-box}
+.hv2 a{color:#211F1C}
+.hv2 a:hover{color:#B14C15}
+.hv2 button{font:inherit;cursor:pointer}
+.hv2 :focus-visible{outline:3px solid #B14C15;outline-offset:3px}
+.hv2 .d{font-family:'Bricolage Grotesque Variable','Bricolage Grotesque','Inter Variable',Inter,system-ui,sans-serif}
+.hv2 .nl{color:#fff;text-decoration:none;font-size:15px;font-weight:500}
+.hv2 .nl:hover{color:#FBD3AE}
+.hv2 .nn{color:#211F1C;text-decoration:none;font-size:15px;font-weight:500}
+.hv2 .nn:hover{color:#B14C15}
+.hv2 .fl{color:#CFCAC0;text-decoration:none;font-size:14px}
+.hv2 .fl:hover{color:#fff}
+.hv2 .pill{transition:transform .15s ease,box-shadow .15s ease}
+.hv2 .pill:hover{transform:translateY(-1px);box-shadow:0 8px 20px rgba(33,31,28,.18)}
+.hv2 .card{transition:transform .2s ease,box-shadow .2s ease}
+.hv2 .cplay{transition:transform .2s ease}
+.hv2 button:hover .cplay{transform:scale(1.06)}
+.hv2 .card:hover{transform:translateY(-3px);box-shadow:0 22px 48px rgba(33,31,28,.09)}
+.hv2 .hero{min-height:clamp(540px,calc(47vw - 80px),800px)}
+.hv2 .hv{position:absolute;z-index:-2;inset:0;width:100%;height:100%;object-fit:cover;object-position:100% 50%}
+.hv2 .hsnd:focus-visible{outline:2px solid #FFFFFF;outline-offset:2px}
+.hv2 .hveil{position:absolute;z-index:-1;inset:0;background:linear-gradient(90deg,rgba(24,22,20,.9) 0%,rgba(24,22,20,.8) calc(var(--tl) + 300px),rgba(24,22,20,.38) calc(var(--tl) + 520px),rgba(24,22,20,0) calc(var(--tl) + 640px)),linear-gradient(180deg,rgba(24,22,20,.6) 0,rgba(24,22,20,0) 17%,rgba(24,22,20,0) 76%,rgba(24,22,20,.85) 100%)}
+.hv2 .hero{--tl:max(40px,calc((100vw - 1280px) / 2 + 24px))}
+.hv2 .htext{flex:1;align-items:flex-start;justify-content:center;text-align:left;gap:clamp(16px,1.6vw,24px);padding:28px 24px 44px var(--tl);width:calc(var(--tl) + min(500px,calc(41vw - 60px)));box-sizing:border-box}
+.hv2 .hh1{font-size:clamp(38px,3.4vw,52px);line-height:1.08;max-width:100%}
+.hv2 .hbtns{justify-content:flex-start}
+@media (min-width:1260px) and (max-width:1419px){.hv2 .hcap{top:8px!important;padding-top:9px!important;padding-bottom:11px!important}
+.hv2 .hbtns{gap:12px}
+.hv2 .hbtns .pill{padding:13px 19px!important;font-size:15px!important}
+}
+@media (max-width:1259px){.hv2 .hero{min-height:0}
+.hv2 .hv{position:relative;z-index:0;inset:auto;order:3;width:calc(100% - 32px);height:auto;aspect-ratio:16/9;margin:0 16px 22px;border-radius:18px;object-position:100% 50%}
+.hv2 .hveil{display:none}
+.hv2 .htext{width:auto;align-items:center;text-align:center;padding:40px 20px 28px;gap:22px}
+.hv2 .hh1{font-size:clamp(34px,5.4vw,56px);max-width:1040px}
+.hv2 .hbtns{justify-content:center}
+.hv2 .hstrip{order:4}
+}
+.hv2 .mcs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.hv2 .mc{display:flex;gap:14px;align-items:flex-start;padding:16px;border:1px solid #E9E5DC;border-radius:16px;background:#FAF8F4}
+@media (max-width:980px){.hv2 .mcs{grid-template-columns:minmax(0,1fr)}
+}
+.hv2 .cs{border-radius:22px;background:#FAF8F4;border:1px solid #E9E5DC;box-shadow:0 30px 70px rgba(33,31,28,.10);overflow:hidden;color:#23211E}
+.hv2 .cs-top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 22px}
+.hv2 .cs-title{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#6B675F;font-weight:500;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.hv2 .cs-pill{flex:none;display:inline-flex;align-items:center;gap:7px;font-size:13px;padding:6px 12px;border-radius:999px;background:#F3F0E9}
+.hv2 .cs-grid{display:grid;grid-template-columns:minmax(0,330px) minmax(0,1fr) minmax(0,340px);gap:20px;padding:0 20px 20px;align-items:stretch}
+.hv2 .cs-card{background:#fff;border:1px solid #E9E5DC;border-radius:12px}
+.hv2 .cs-left{align-self:start;display:flex;flex-direction:column;gap:14px;padding:22px}
+.hv2 .cs-right{position:relative}
+.hv2 .cs-in{position:absolute;inset:0;padding:22px;overflow:hidden;-webkit-mask-image:linear-gradient(180deg,#000 80%,transparent 99%);mask-image:linear-gradient(180deg,#000 80%,transparent 99%)}
+.hv2 .cs-scroll{position:absolute;inset:0;padding:20px 14px;overflow:auto}
+.hv2 .sv-grid{display:grid;grid-template-columns:minmax(0,280px) minmax(0,1fr) minmax(0,380px);gap:20px;padding:0 20px 20px;align-items:stretch}
+.hv2 .sv-card{background:#fff;border:1px solid #E9E5DC;border-radius:12px;padding:22px;display:flex;flex-direction:column;min-width:0}
+.hv2 .sv-row{display:grid;grid-template-columns:minmax(0,1fr) 40px 76px 34px;align-items:center;gap:12px;width:100%;border:1px solid transparent;border-radius:10px;padding:11px 12px;text-align:left;font:inherit;color:inherit;cursor:pointer;transition:background .2s ease}
+.hv2 .sv-row:hover{background:#F7F4EE}
+.hv2 .sv-num{font-variant-numeric:tabular-nums;font-feature-settings:'tnum'}
+@media (max-width:980px){.hv2 .sv-grid{grid-template-columns:minmax(0,1fr)}
+}
+.hv2 .cs-chip{font-size:13px;padding:4px 11px;border-radius:999px;background:#F3F0E9}
+.hv2 .cs-mid{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:4px 0 6px}
+.hv2 .halo{position:relative;width:min(300px,100%);aspect-ratio:1;display:flex;align-items:center;justify-content:center;background:radial-gradient(circle closest-side,transparent 0 53%,rgba(242,131,43,.42) 54% 58%,rgba(242,131,43,.16) 59% 66%,rgba(234,165,182,.20) 67% 79%,rgba(234,165,182,.08) 80% 92%,transparent 96%)}
+.hv2 .halo img{position:relative;z-index:1;width:52%;aspect-ratio:1;border-radius:999px;object-fit:cover;object-position:50% 20%;border:5px solid #F8CFA6}
+.hv2 .halo .bdg{position:absolute;z-index:2;left:50%;top:calc(76% - 26px);transform:translateX(-50%);width:52px;height:52px;border-radius:999px;background:#F2832B;color:#23211E;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 20px rgba(242,131,43,.35)}
+.hv2 .wisp{position:absolute;top:50%;width:26%;height:58px;transform:translateY(-50%);opacity:.75}
+.hv2 .wisp svg{display:block;width:100%;height:100%}
+.hv2 .wisp.l{left:-6%}
+.hv2 .wisp.r{right:-6%}
+@media (max-width:980px){.hv2 .cs-grid{grid-template-columns:minmax(0,1fr)}
+.hv2 .cs-mid{order:-1}
+.hv2 .cs-right{min-height:400px}
+.hv2 .cs-title{white-space:normal}
+}
+@supports (animation-timeline: scroll()){.hv2 .hero{animation:hv2-hs linear both;animation-timeline:scroll();animation-range:0 560px}
+@keyframes hv2-hs{to{margin:0 3.5vw;border-radius:32px}}
+.hv2 .rv{animation:hv2-rv linear both;animation-timeline:view();animation-range:entry 0% cover 30%}
+@keyframes hv2-rv{from{opacity:.12;transform:translateY(22px)}}
+}
+@media (max-width:820px){.hv2 .fl,.hv2 .tap{display:inline-block;padding-top:11px!important;padding-bottom:11px!important}
+.hv2 footer .fl{margin:-8px 0}
+}
+@media (max-width:600px){.hv2 .svh{display:none!important}
+.hv2 .sv-row{grid-template-columns:40px minmax(0,1fr) 34px;row-gap:6px}
+.hv2 .svn{grid-column:1/-1}
+.hv2 .cplab{display:none!important}
+.hv2 .ct{flex-basis:70px!important;min-height:78px!important;border-radius:12px!important}
+}
+@media (max-width:820px){.hv2 .sm-hide{display:none!important}
+}
+@media (max-width:1259px){.hv2 .hcap{position:static!important;order:3;width:auto!important;margin:0 16px 22px;box-shadow:none!important}
+.hv2 .hero .hv{margin-bottom:10px}
+}
+@media (max-width:600px){.hv2 .hcapt{min-height:5.6em!important}
+}
+@media (prefers-reduced-motion:reduce){.hv2 *{transition:none!important;animation:none!important}
+}
